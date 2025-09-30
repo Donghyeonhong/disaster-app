@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0EFDC"
+    android:padding="16dp"
+    android:id="@+id/typhoon">
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="80dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/textToRead"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. 태풍 \n태풍은 북서태평양에서 발생하는 열대저기압으로, 바닷물의 따뜻한 해류로부터
+증발한 수증기가 상승 기류의 압박을 강하게 받았을 때 나타나는 강한 비바람을 동반하는 자연 현상,
+또는 이 저기압대의 이동에 따른 자연재해를 이른다.
+\n\n2. 태풍 대비 \n① 태풍 대비의 경우 외출을 자제하고, 기상 상황을 수시로 확인한다.
+\n② 위험지역 접근을 피하고, 안전한 곳으로 대피한다,
+\n③ 가정에서는 출입문과 창문을 닫고, 바람에 날아갈 수 있는 물건을 꼼꼼히 챙겨야 한다.
+\n\n3. 태풍 신고 방법 \n만약 태풍에 의해 피해가 생겼을 경우 재난이 종료된 날로부터 10일 이내에 시·군·구청이나
+행정복지센터(주민센터)에 방문하거나, 국민재난안전포털 사이트에서 온라인으로 신고할 수 있다.
+특히, 고립된 지역에서는 119나 행정복지센터에 신고하여 도움을 요청할 수 있습니다. "
+                android:textSize="18sp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/btnToggleTTS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TTS 읽기 시작"
+                android:layout_marginTop="24dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 경계선 -->
+    <View
+        android:id="@+id/bottom_separator"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#FF000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/typhoon_bottom_navigation" />
+
+    <!-- 하단 네비게이션 바 -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/typhoon_bottom_navigation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:elevation="0dp"
+        android:background="#F0EFDC"
+        app:itemIconTint="@color/nav_icon_selector"
+        app:itemTextColor="@color/nav_text_selector"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+

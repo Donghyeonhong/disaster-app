@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0EFDC"
+    android:padding="16dp"
+    android:id="@+id/fire">
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="80dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/textToRead"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. 화재 \n불이 통제되지 않고 퍼지면서 사람의 생명이나 재산, 환경에 피해를 주는 사고
+\n\n2. 주요원인 \n① 담배, 가스레인지, 인두기 등 사용 부주의 \n② 누전, 과열, 과부하 등 전기적 요인
+\n③ 기계 마찰, 과열 등 기계적 요인 \n④ 낙뢰, 폭염 등 자연적 요인 \n⑤ 의도적인 불 지르기(방화) \n\n3. 화재 시 탈출 요령
+\n① 불길을 확인하고 즉시 대피 \n② 젖은 수건으로 입과 코 가리기 \n③ 낮은자세로 이동 \n④ 엘리베이터 사용 금지
+\n⑤ 피난 경로 미리 숙지 \n⑥ 불이 난 문은 손으로 대략 온도 확인 후 개방 \n\n4. 소화기 사용법(PASS 요령)
+\n① P - Pull: 안전핀 뽑기 \n② A - Aim: 노즐을 불의 기초(불씨)로 향하게 \n③ S - Squeeze: 손잡이 꽉 쥐기
+\n④ S - Sweep: 좌우로 흔들며 불 끄기 \n\n 5. 화재 신고 방법 \n 119에 전화 후 '불이 났어요!', '장소는 ○○입니다!',
+ '사람이 있어요/없어요' 등 짧게 상황을 설명하고 침착하게 대답하기 \n\n6. 화재 예방 수칙 \n① 콘센트에 문어발식 사용 금지
+\n② 전기장판, 난로 등 장시간 방치 금지 \n③ 가스밸브는 외출 시 꼭 잠그기 \n④ 소화기, 화재감지기 구비
+\n⑤ 어린이의 불장난 금지 교육"
+                android:textSize="18sp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/btnToggleTTS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TTS 읽기 시작"
+                android:layout_marginTop="24dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 경계선 -->
+    <View
+        android:id="@+id/bottom_separator"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#FF000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/fire_bottom_navigation" />
+
+    <!-- 하단 네비게이션 바 -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/fire_bottom_navigation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:elevation="0dp"
+        android:background="#F0EFDC"
+        app:itemIconTint="@color/nav_icon_selector"
+        app:itemTextColor="@color/nav_text_selector"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

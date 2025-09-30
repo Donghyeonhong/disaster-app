@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0EFDC"
+    android:padding="16dp"
+    android:id="@+id/sinkhole">
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="80dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/textToRead"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. 싱크홀 \n싱크홀은 지표면이 붕괴되면서 형성된 함몰 또는 구멍을 의미.
+\n\n2. 싱크홀 원인 \n싱크홀 원인싱크홀이 일어나는 이유에는 부실하거나 노후된 배수시설, 셰일 가스 채굴 등이 있다.
+\n\n3. 싱크홀 전조 증상 \n① 전조 증상으로는 도로의 균열, 높낮이 차이, 움푹 들어간 곳, 아스팔트의 변형 등이 있다.
+\n② 주변 건물이나 주택의 벽에 균열이 생기거나 수도꼭지, 샤워기에서 물이 갑자기 줄어들거나 소리가 달라지는 것도 싱크홀
+발생의 전조 증상일 수 있다.
+\n\n4. 싱크홀 대처 \n 만약 싱크홀에 빠졌을시 머리를 보호하고, 몸이 물이나 전선에 닿지 않도록 주의해야한다.
+\n\n5. 싱크홀 신고 방법 \n싱크홀을 신고할 경우 지역의 도로관리사업소, 관할구청, 안전신문고 또는 119, 112 등 다양한 채널을 통해 가능하다."
+                android:textSize="18sp"
+                android:padding="16dp" />
+
+            <Button
+                android:id="@+id/btnToggleTTS"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TTS 읽기 시작"
+                android:layout_marginTop="24dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 경계선 -->
+    <View
+        android:id="@+id/bottom_separator"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#FF000000"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/sink_bottom_navigation" />
+
+    <!-- 하단 네비게이션 바 -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/sink_bottom_navigation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:elevation="0dp"
+        android:background="#F0EFDC"
+        app:itemIconTint="@color/nav_icon_selector"
+        app:itemTextColor="@color/nav_text_selector"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
